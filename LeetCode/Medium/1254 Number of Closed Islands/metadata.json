@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int closedIsland(vector<vector<int>>& grid) {\n        int m = grid.size();\n        int n = grid[0].size();\n        vector<vector<bool>> visit(m, vector<bool>(n));\n        int count = 0;\n        for (int i = 0; i < m; i++) {\n            for (int j = 0; j < n; j++) {\n                if (grid[i][j] == 0 && !visit[i][j] && bfs(i, j, m, n, grid, visit)) {\n                    count++;\n                }\n            }\n        }\n        return count;\n    }\n\n    bool bfs(int x, int y, int m, int n, vector<vector<int>>& grid, vector<vector<bool>>& visit) {\n        queue<pair<int, int>> q;\n        q.push({x, y});\n        visit[x][y] = 2;\n        bool isClosed = true;\n\n        vector<int> dirx{0, 1, 0, -1};\n        vector<int> diry{-1, 0, 1, 0};\n\n        while (!q.empty()) {\n            x = q.front().first;   // row nnumber\n            y = q.front().second;  // column number\n            q.pop();\n\n            for (int i = 0; i < 4; i++) {\n                int r = x + dirx[i];\n                int c = y + diry[i];\n                if (r < 0 || r >= m || c < 0 || c >= n) {\n                    // (x, y) is a boundary cell.\n                    isClosed = false;\n                } else if (grid[r][c] == 0 && !visit[r][c]) {\n                    q.push({r, c});\n                    visit[r][c] = true;\n                }\n            }\n        }\n\n        return isClosed;\n    }\n};",
+  "difficulty": "Medium",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Number of Closed Islands",
+  "problemNumber": "1254",
+  "submissionDate": "2026-10-25T09:02:31.996Z",
+  "submissionUrl": "https://leetcode.com/problems/number-of-closed-islands/submissions/2181245411/?envType=daily-question&envId=2026-10-25"
+}
