@@ -1,10 +1,10 @@
 {
-  "code": "class Solution {\npublic:\n    double largestTriangleArea(vector<vector<int>>& points) {\n        double area=0.0;\n        int n=points.size();\n        //o\n    }\n};",
+  "code": "class Solution {\npublic:\n    double largestTriangleArea(vector<vector<int>>& points) {\n        double area=0.0;\n        int n=points.size();\n        //o(n3) god hel\n    }\n};",
   "difficulty": "Easy",
   "language": "c++",
   "platform": "LeetCode",
   "problemName": "Largest Triangle Area",
   "problemNumber": "812",
-  "submissionDate": "2026-10-26T05:49:55.191Z",
+  "submissionDate": "2026-10-26T05:50:00.335Z",
   "submissionUrl": "https://leetcode.com/problems/largest-triangle-area/"
 }
