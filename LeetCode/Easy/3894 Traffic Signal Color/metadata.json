@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\n    public String trafficSignal(int timer) {\n        if(timer ==0)return \"Green\";\n        else if(timer ==30)return \"Orange\";\n        else if(timer>30 && timer<=90)return \"Red\";\n        else return \"Invalid\";\n    }\n}",
+  "difficulty": "Easy",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Traffic Signal Color",
+  "problemNumber": "3894",
+  "submissionDate": "2026-12-27T11:37:29.151Z",
+  "submissionUrl": "https://leetcode.com/problems/traffic-signal-color/submissions/2225885702/?envType=daily-question&envId=2026-12-27"
+}
