@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n  void moveZeroes(vector<int>& nums) {\n      int n = nums.size();\n\n      // Count the zeroes\n      int numZeroes = 0;\n      for (int i = 0; i < n; i++) {\n          numZeroes += (nums[i] == 0);\n      }\n\n      // Make all the non-zero elements retain their original order.\n      vector<int> ans;\n      for (int i = 0; i < n; i++) {\n          if (nums[i] != 0) {\n              ans.push_back(nums[i]);\n          }\n      }\n\n      // Move all zeroes to the end\n      while (numZeroes--) {\n          ans.push_back(0);\n      }\n\n      // Combine the result\n      for (int i = 0; i < n; i++) {\n          nums[i] = ans[i];\n      }\n  }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Move Zeroes",
+  "problemNumber": "283",
+  "submissionDate": "2026-08-02T06:55:01.215Z",
+  "submissionUrl": "https://leetcode.com/problems/move-zeroes/"
+}
