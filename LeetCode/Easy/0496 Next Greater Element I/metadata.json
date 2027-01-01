@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    vector<int> nextGreaterElement(vector<int>& nums1, vector<int>& nums2) {\n        vector<int> result;\n\n        for (int i = 0; i < nums1.size(); i++) {\n            int ans = -1;\n\n            for (int j = 0; j < nums2.size(); j++) {\n                if (nums1[i] == nums2[j]) {\n                    for (int k = j + 1; k < nums2.size(); k++) {\n                        if (nums2[k] > nums1[i]) {\n                            ans = nums2[k];\n                            break;\n                        }\n                    }\n                    break;\n                }\n            }\n\n            result.push_back(ans);\n        }\n\n        return result;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Next Greater Element I",
+  "problemNumber": "496",
+  "submissionDate": "2026-10-25T09:33:16.545Z",
+  "submissionUrl": "https://leetcode.com/problems/next-greater-element-i/submissions/2181263424/"
+}
