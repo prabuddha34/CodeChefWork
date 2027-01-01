@@ -1,0 +1,10 @@
+{
+  "code": "\nclass Solution {\npublic:\n    int diff = INT_MAX;\n    TreeNode* prev = NULL;\n\n    void dfs(TreeNode* root) {\n        if (root == NULL) return;\n\n        if (root->left) dfs(root->left);\n\n        if (prev != NULL) {\n            diff = min(diff, abs(prev->val - root->val));\n        }\n\n        prev = root;\n\n        if (root->right) dfs(root->right);\n    }\n\n    int getMinimumDifference(TreeNode* root) {\n        dfs(root);\n        return diff;\n    }\n};\n",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Minimum Absolute Difference in BST",
+  "problemNumber": "530",
+  "submissionDate": "2026-10-25T09:44:14.150Z",
+  "submissionUrl": "https://leetcode.com/problems/minimum-absolute-difference-in-bst/submissions/2181269857/"
+}
