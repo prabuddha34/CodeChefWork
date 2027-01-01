@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int findContentChildren(std::vector<int>& g, std::vector<int>& s) {\n        sort(g.begin(), g.end());\n        sort(s.begin(), s.end());\n        int contentChildren = 0;\n        int cookieIndex = 0;\n        while (cookieIndex < s.size() && contentChildren < g.size()) {\n            if (s[cookieIndex] >= g[contentChildren]) {\n                contentChildren++;\n            }\n            cookieIndex++;\n        }\n        return contentChildren;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Assign Cookies",
+  "problemNumber": "455",
+  "submissionDate": "2026-10-20T06:14:31.411Z",
+  "submissionUrl": "https://leetcode.com/problems/assign-cookies/submissions/2176803010/?envType=problem-list-v2&envId=array"
+}
