@@ -10,7 +10,8 @@ public:
                    int x1 = points[i][0], y1 = points[i][1];
                     int x2 = points[j][0], y2 = points[j][1];
                     int x3 = points[k][0], y3 = points[k][1];
-                    //gets those vals and cal the area
+                    //gets those vals and cal the area 
+                    
                 }
             }
         }
