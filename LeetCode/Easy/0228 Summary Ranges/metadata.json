@@ -1,0 +1,10 @@
+{
+  "code": "\nclass Solution {\npublic:\n    vector<string> summaryRanges(vector<int>& nums) {\n        vector<string> ans;\n        int n = nums.size();\n\n        int i = 0;\n\n        while (i < n) {\n            int start = nums[i];\n\n            while (i + 1 < n && nums[i + 1] == nums[i] + 1) {\n                i++;\n            }\n\n            if (start == nums[i]) {\n                ans.push_back(to_string(start));\n            }\n            else {\n                ans.push_back(to_string(start) + \"->\" + to_string(nums[i]));\n            }\n\n            i++;\n        }\n\n        return ans;\n    }\n};\n",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Summary Ranges",
+  "problemNumber": "228",
+  "submissionDate": "2026-10-20T06:04:57.298Z",
+  "submissionUrl": "https://leetcode.com/problems/summary-ranges/submissions/2176796132/?envType=problem-list-v2&envId=array"
+}
