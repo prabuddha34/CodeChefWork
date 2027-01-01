@@ -3,6 +3,7 @@ public:
     double largestTriangleArea(vector<vector<int>>& points) {
         double area=0.0;
         int n=points.size();
-        //o(n3) god hel
+        //o(n3) god help me lol 
+        for(int i=0)
     }
 };
