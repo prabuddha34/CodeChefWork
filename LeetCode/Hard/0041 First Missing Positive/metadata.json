@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int firstMissingPositive(vector<int>& nums) {\n        int n = nums.size();\n        bool contains1 = false;\n\n        // Replace negative numbers, zeros,\n        // and numbers larger than n with 1s.\n        // After this nums contains only positive numbers.\n        for (int i = 0; i < n; i++) {\n            // Check whether 1 is in the original array\n            if (nums[i] == 1) {\n                contains1 = true;\n            }\n            if (nums[i] <= 0 || nums[i] > n) {\n                nums[i] = 1;\n            }\n        }\n\n        if (!contains1) return 1;\n\n        // Mark whether integers 1 to n are in nums\n        // Use index as a hash key and negative sign as a presence detector.\n        for (int i = 0; i < n; i++) {\n            int value = abs(nums[i]);\n            if (value == n) {\n                nums[0] = -abs(nums[0]);\n            } else {\n                nums[value] = -abs(nums[value]);\n            }\n        }\n\n        // First positive in nums is smallest missing positive integer\n        for (int i = 1; i < n; i++) {\n            if (nums[i] > 0) return i;\n        }\n\n        // nums[0] stores whether n is in nums\n        if (nums[0] > 0) {\n            return n;\n        }\n\n        // If nums contained all elements 1 to n\n        // the smallest missing positive number is n + 1\n        return n + 1;\n    }\n};",
+  "difficulty": "Hard",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "First Missing Positive",
+  "problemNumber": "41",
+  "submissionDate": "2026-09-01T18:46:38.942Z",
+  "submissionUrl": "https://leetcode.com/problems/first-missing-positive/"
+}
