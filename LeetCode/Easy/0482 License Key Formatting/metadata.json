@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    string licenseKeyFormatting(string s, int k) {\n        int count = 0;\n        int n = s.length();\n        string ans = \"\";\n        for (int i = n - 1; i >= 0; i--) {\n            if (s[i] != '-') {\n                ans.push_back(toupper(s[i]));\n                count++;\n                if (count == k) {\n                    ans.push_back('-');\n                    count = 0;\n                }\n            }\n        }\n        // Make sure that the last character is not a dash\n        if (ans.size() > 0 && ans.back() == '-') {\n           ans.pop_back();\n        }\n        // Reversing the string\n        reverse(ans.begin(), ans.end());\n        return ans;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "License Key Formatting",
+  "problemNumber": "482",
+  "submissionDate": "2026-10-25T09:23:53.041Z",
+  "submissionUrl": "https://leetcode.com/problems/license-key-formatting/submissions/2181257980/"
+}
