@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    vector<long long> resultArray(vector<int>& nums, int k) {\n        int n = nums.size();\n        vector<long long> result(k);\n        vector<long long> dp(k);  // Initial state: no elements have been\n                                  // processed, so no non-empty subarray exists.\n\n        for (int i = 0; i < n; i++) {\n            vector<long long> ndp(k);  // Current-layer state (rolling array).\n\n            ndp[nums[i] % k]++;\n\n            for (int r = 0; r < k; r++) {\n                ndp[(long long)r * nums[i] % k] += dp[r];\n            }\n\n            dp = move(ndp);  // Update the state.\n\n            // Accumulate the answer.\n            for (int r = 0; r < k; r++) {\n                result[r] += dp[r];\n            }\n        }\n\n        return result;\n    }\n};",
+  "difficulty": "Medium",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Find X Value of Array I",
+  "problemNumber": "3524",
+  "submissionDate": "2026-09-21T08:21:44.186Z",
+  "submissionUrl": "https://leetcode.com/problems/find-x-value-of-array-i/submissions/2148432012/?envType=daily-question&envId=2026-09-21"
+}
