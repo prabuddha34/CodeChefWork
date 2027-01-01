@@ -1,10 +1,10 @@
 {
-  "code": "class MyHashMap {\npublic:\nint data[1000001];\n\n    MyHashMap() {\n        fill(data,data+1000001,-1);\n    }\n    \n    void put(int key, int value) {\n        data[key]=value;\n    }\n    \n    int get(int key) {\n        \n    return data[key];\n        \n    }\n    \n    void remove(int key) {\n        data[key]=-1;\n    }\n};\n\n/**\n * Your MyHashMap object will be instantiated and called as such:\n * MyHashMap* obj = new MyHashMap();\n * obj->put(key,value);\n * int param_2 = obj->get(key);\n * obj->remove(key);\n */",
+  "code": "c\n",
   "difficulty": "Easy",
   "language": "c++",
   "platform": "LeetCode",
   "problemName": "Design HashMap",
   "problemNumber": "706",
-  "submissionDate": "2026-10-26T05:26:12.903Z",
+  "submissionDate": "2026-10-26T05:29:29.626Z",
   "submissionUrl": "https://leetcode.com/problems/design-hashmap/submissions/2181929725/"
 }
