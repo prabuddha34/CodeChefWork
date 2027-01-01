@@ -11,6 +11,7 @@ public:
                     int x2 = points[j][0], y2 = points[j][1];
                     int x3 = points[k][0], y3 = points[k][1];
                     //gets those vals and cal the area 
+                    double area = 0.5 * abs(x1*(y2 - y3) + x2*(y3 - y1) + x3*(y1 - y2)); 
                     
                 }
             }
