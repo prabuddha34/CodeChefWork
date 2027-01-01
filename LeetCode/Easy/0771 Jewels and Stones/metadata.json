@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    //Approach : Hash Map / Frequency Lookup\n\n    //Time Complexity = O(J + S) =>\n    /*\n    There are two loops:\n    1. Loop through jewels:\n        * Runs J times → O(J)\n    2. Loop through stones:\n        * Runs S times → O(S)\n        * Hash map lookup mp[c] is O(1) on average.\n    */\n\n    //Space Complexity = O(J) =>\n    /* We store each unique jewel character in the hash map.\n    * There can be at most J entries.\n    */\n\n    int numJewelsInStones(string jewels, string stones) {\n\n        unordered_map<char, bool> mp;//to store ...\n\n        //first store all jewels\n        for(char c : jewels){\n            mp[c] = true;\n        }\n        \n        // Check each stone and count jewels\n        int count = 0;\n\n        for(char c : stones){\n            \n            //check if stone is found in map that means it is a jewel\n            //because only jewels were stored in map\n            if(mp[c]){  \n                count++;\n            }\n        }\n\n        //finally return the output\n        return count;\n\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Jewels and Stones",
+  "problemNumber": "771",
+  "submissionDate": "2026-10-26T05:41:10.309Z",
+  "submissionUrl": "https://leetcode.com/problems/jewels-and-stones/submissions/2181939331/"
+}
