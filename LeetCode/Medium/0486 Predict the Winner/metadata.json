@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\n    public boolean predictTheWinner(int[] A) {\n        int n = A.length;\n        if ((n & 1) == 0) return true;\n\n        int[][] dp = new int[n][n];\n        for (int[] r : dp) \n            Arrays.fill(r, -1);\n        \n        return maxDiff(0, n - 1, A, dp) >= 0;\n    }\n\n    private int maxDiff(int i, int j, int[] A, int[][] dp) {\n        if (dp[i][j] != -1) return dp[i][j];        \n        if (i == j) return dp[i][j] = A[i];\n        \n        return dp[i][j] = Math.max(\n            A[i] - maxDiff(i + 1, j, A, dp),\n            A[j] - maxDiff(i, j - 1, A, dp)\n        );\n    }\n}",
+  "difficulty": "Medium",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Predict the Winner",
+  "problemNumber": "486",
+  "submissionDate": "2026-08-01T05:11:36.673Z",
+  "submissionUrl": "https://leetcode.com/problems/predict-the-winner/?envType=daily-question&envId=2026-08-01"
+}
