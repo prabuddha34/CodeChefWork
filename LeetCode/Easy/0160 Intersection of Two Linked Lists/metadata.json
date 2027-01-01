@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * Definition for singly-linked list.\n * struct ListNode {\n *     int val;\n *     ListNode *next;\n *     ListNode(int x) : val(x), next(NULL) {}\n * };\n */\nclass Solution {\npublic:\n    ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {\n        ListNode *a=headA;\n        ListNode *b=headB;\n        while(a!=b){\n              a = a ? a->next : headB;\n            b = b ? b->next : headA;\n        }\n        return a;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Intersection of Two Linked Lists",
+  "problemNumber": "160",
+  "submissionDate": "2026-08-02T06:58:24.148Z",
+  "submissionUrl": "https://leetcode.com/problems/intersection-of-two-linked-lists/"
+}
