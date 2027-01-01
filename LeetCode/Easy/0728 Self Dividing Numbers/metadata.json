@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n   \nbool divide(int a, int b) {\n    if (b == 0) return false;\n    if (a % b == 0) return true;\n    return false;\n}\n\nbool digit_sep(int n) {\n    int temp = n;\n\n    while (temp > 0) {\n        int digit = temp % 10;\n\n        if (digit == 0 || !divide(n, digit)) {\n            return false;\n        }\n\n        temp = temp / 10;\n    }\n\n    return true;\n}\n\nvector<int> selfDividingNumbers(int left, int right) {\n    vector<int> result;\n\n    for (int i = left; i <= right; i++) {\n        if (digit_sep(i)) {\n            result.push_back(i);\n        }\n    }\n\n    return result;\n}\n\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Self Dividing Numbers",
+  "problemNumber": "728",
+  "submissionDate": "2026-10-25T09:49:50.235Z",
+  "submissionUrl": "https://leetcode.com/problems/self-dividing-numbers/submissions/2181273343/"
+}
