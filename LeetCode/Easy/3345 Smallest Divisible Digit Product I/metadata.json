@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int product(int n) {\n        int prod = 1;\n        while (n > 0) {\n            prod *= (n % 10);\n            n /= 10;\n        }\n        return prod;\n    }\n\n    int smallestNumber(int n, int t) {\n        while (true) {\n            if (product(n) % t == 0)\n                return n;\n            n++;\n        }\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Smallest Divisible Digit Product I",
+  "problemNumber": "3345",
+  "submissionDate": "2026-08-06T11:16:50.283Z",
+  "submissionUrl": "https://leetcode.com/problems/smallest-divisible-digit-product-i/submissions/2096580886/?envType=daily-question&envId=2026-08-06"
+}
