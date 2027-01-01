@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    bool canConstruct(string ransomNote, string magazine) {\n        int freq[26] = {0};\n\n        // Count characters in magazine\n        for (char c : magazine) {\n            freq[c - 'a']++;\n        }\n\n        // Check if ransomNote can be formed\n        for (char c : ransomNote) {\n            if (--freq[c - 'a'] < 0)\n                return false;\n        }\n\n        return true;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Ransom Note",
+  "problemNumber": "383",
+  "submissionDate": "2026-08-02T06:53:42.483Z",
+  "submissionUrl": "https://leetcode.com/problems/ransom-note/"
+}
