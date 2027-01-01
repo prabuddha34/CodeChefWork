@@ -5,7 +5,7 @@ public:
         int n=points.size();
         //o(n3) god help me lol 
         for(int i=0;i<n;i++){
-            for(int j=i+1)
+            for(int j=i+1;j<n;j)
         }
     }
 };
