@@ -1,6 +1,6 @@
 class Solution {
 public:
     bool rotateString(string s, string goal) {
-        if(s.length()!=gor)
-    }
+        if(s.length()!=goal.length())
+re    }
 };
