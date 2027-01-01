@@ -4,6 +4,8 @@ public:
         double area=0.0;
         int n=points.size();
         //o(n3) god help me lol 
-        for(int i=0)
+        for(int i=0;i<n;i++){
+            for
+        }
     }
 };
