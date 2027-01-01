@@ -16,6 +16,6 @@ public:
                 }
             }
         }
-        return arr
+        return areaL;
     }
 };
