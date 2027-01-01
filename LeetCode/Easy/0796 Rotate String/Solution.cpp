@@ -4,6 +4,6 @@ public:
         if(s.length()!=goal.length())return false; //this is the edge case !
         string join=s+s;
 
-        return join.find(goal)<joi
+        return join.find(goal)<join.length();
     }
 };

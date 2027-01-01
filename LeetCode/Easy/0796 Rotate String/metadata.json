@@ -1,10 +1,10 @@
 {
-  "code": "class Solution {\npublic:\n    bool rotateString(string s, string goal) {\n        if(s.length()!=goal.length())return false; //this is the edge case !\n        string join=s+s;\n\n        return join.find(goal)<joi\n    }\n};",
+  "code": "class Solution {\npublic:\n    bool rotateString(string s, string goal) {\n        if(s.length()!=goal.length())return false; //this is the edge case !\n        string join=s+s;\n\n        return join.find(goal)<join.length();\n    }\n};",
   "difficulty": "Easy",
   "language": "c++",
   "platform": "LeetCode",
   "problemName": "Rotate String",
   "problemNumber": "796",
-  "submissionDate": "2026-10-26T05:46:15.464Z",
-  "submissionUrl": "https://leetcode.com/problems/rotate-string/"
+  "submissionDate": "2026-10-26T05:46:20.678Z",
+  "submissionUrl": "https://leetcode.com/problems/rotate-string/submissions/2181942658/"
 }
