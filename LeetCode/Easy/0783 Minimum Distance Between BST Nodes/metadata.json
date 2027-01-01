@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n\nint res=INT_MAX,pre=-1;\n    int minDiffInBST(TreeNode* root) {\n  if(root->left!=NULL){\n    minDiffInBST(root->left);\n  }\n  if(pre>=0)res=min(res,root->val-pre);\n  pre=root->val;\n if (root->right != NULL) minDiffInBST(root->right);\n        return res;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Minimum Distance Between BST Nodes",
+  "problemNumber": "783",
+  "submissionDate": "2026-10-26T05:44:11.015Z",
+  "submissionUrl": "https://leetcode.com/problems/minimum-distance-between-bst-nodes/submissions/2181941283/"
+}
