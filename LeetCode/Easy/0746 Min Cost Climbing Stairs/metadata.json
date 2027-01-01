@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int minCostClimbingStairs(vector<int>& cost) {\n        int n=cost.size();\n        cost.push_back(0);\n              for (int i = n - 3; i >= 0; i--) {\n            cost[i] += min(cost[i + 1], cost[i + 2]);\n        }\n\n        return min(cost[0], cost[1]);   \n    }\n};\n",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Min Cost Climbing Stairs",
+  "problemNumber": "746",
+  "submissionDate": "2026-10-26T05:30:40.765Z",
+  "submissionUrl": "https://leetcode.com/problems/min-cost-climbing-stairs/submissions/2181932650/"
+}
