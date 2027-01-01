@@ -1,0 +1,10 @@
+{
+  "code": "t = int(input())\nfor _ in range(t):\n    n = int(input())\n    B = list(map(int,input().split()))\n    \n    Bdict = {}\n    for i in B:\n        if i in Bdict:\n            Bdict[i] += 1\n        else:\n            Bdict[i] = 1\n    \n    #print(Bdict)\n    \n    flag = 0\n    for i in Bdict:\n        if (Bdict[i]%i)!=0:\n            flag = 1\n    \n    if flag==1:\n        print(-1)\n    else:\n        dictcount = {}\n        dictassign = {}\n        A = []\n        j = 1\n        for i in B:\n            if i in dictcount:\n                A.append(dictassign[i])\n                dictcount[i] += 1\n                if dictcount[i]==i:\n                    del dictcount[i]\n            else:\n                dictcount[i] = 1\n                dictassign[i] = j\n                A.append(j)\n                if dictcount[i]==i:\n                    del dictcount[i]\n                j = j + 1\n        print(*A)\n            \n            ",
+  "difficulty": "Uncategorized",
+  "language": "python",
+  "platform": "CodeChef",
+  "problemName": "FREQARRRET",
+  "problemNumber": "",
+  "submissionDate": "2027-01-01T10:39:49.591Z",
+  "submissionUrl": "https://www.codechef.com/viewsolution/83066936"
+}
