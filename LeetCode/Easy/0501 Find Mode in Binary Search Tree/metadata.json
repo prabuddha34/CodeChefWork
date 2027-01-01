@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    vector<int> findMode(TreeNode* root) {\n        unordered_map<int, int> counter;\n        dfs(root, counter);\n        int maxFreq = 0;\n\n        for (auto& [key, val] : counter) {\n            maxFreq = max(maxFreq, val);\n        }\n        \n        vector<int> ans;\n        for (auto& [key, val] : counter) {\n            if (val == maxFreq) {\n                ans.push_back(key);\n            } \n        }\n        \n        return ans;\n    }\n    \n    void dfs(TreeNode* node, unordered_map<int, int>& counter) {\n        if (node == nullptr) {\n            return;\n        }\n\n        counter[node->val]++;\n        dfs(node->left, counter);\n        dfs(node->right, counter);\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Find Mode in Binary Search Tree",
+  "problemNumber": "501",
+  "submissionDate": "2026-10-25T09:36:04.273Z",
+  "submissionUrl": "https://leetcode.com/problems/find-mode-in-binary-search-tree/submissions/2181265039/"
+}
