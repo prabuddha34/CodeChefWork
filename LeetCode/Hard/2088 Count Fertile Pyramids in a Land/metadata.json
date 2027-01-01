@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int countPyramids(vector<vector<int>>& grid) {\n        int m = grid.size(), n = grid[0].size();\n        vector<vector<int>> f(m, vector<int>(n));\n        int ans = 0;\n        // Upright pyramids\n        for (int i = m - 1; i >= 0; --i) {\n            for (int j = 0; j < n; ++j) {\n                if (grid[i][j] == 0) {\n                    f[i][j] = -1;\n                } else if (i == m - 1 || j == 0 || j == n - 1) {\n                    f[i][j] = 0;\n                } else {\n                    f[i][j] =\n                        min({f[i + 1][j - 1], f[i + 1][j], f[i + 1][j + 1]}) +\n                        1;\n                    ans += f[i][j];\n                }\n            }\n        }\n        // Inverse pyramids\n        for (int i = 0; i < m; ++i) {\n            for (int j = 0; j < n; ++j) {\n                if (grid[i][j] == 0) {\n                    f[i][j] = -1;\n                } else if (i == 0 || j == 0 || j == n - 1) {\n                    f[i][j] = 0;\n                } else {\n                    f[i][j] =\n                        min({f[i - 1][j - 1], f[i - 1][j], f[i - 1][j + 1]}) +\n                        1;\n                    ans += f[i][j];\n                }\n            }\n        }\n\n        return ans;\n    }\n};",
+  "difficulty": "Hard",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Count Fertile Pyramids in a Land",
+  "problemNumber": "2088",
+  "submissionDate": "2026-12-14T09:08:55.357Z",
+  "submissionUrl": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/?envType=daily-question&envId=2026-12-14"
+}
