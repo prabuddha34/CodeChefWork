@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int minLights(vector<int>& lights) {\n        const int n = static_cast<int>(lights.size());\n        vector<int> diff(n + 1, 0);\n\n        for (int i = 0; i < n; ++i) {\n            const int v = lights[i];\n            if (v > 0) {\n                ++diff[max(0, i - v)];\n                --diff[min(n, i + v + 1)];\n            }\n        }\n        ++diff[n];\n\n        int isLit = 0, len = 0;\n        int ans = 0;\n        for (int i = 0; i <= n; ++i) {\n            isLit += diff[i];\n\n            if (isLit > 0) {\n                ans += (len + 2) / 3;\n                len = 0;\n            } else {\n                ++len;\n            }\n        }\n\n        return ans;\n    }\n};",
+  "difficulty": "Medium",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Minimum Lights to Illuminate a Road",
+  "problemNumber": "3964",
+  "submissionDate": "2026-12-28T04:42:38.378Z",
+  "submissionUrl": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/?envType=daily-question&envId=2026-12-28"
+}
