@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    static constexpr int MIN = -50000001;\n    static inline string s[] = {\"Bob\", \"Tie\", \"Alice\"};\n\n    string stoneGameIII(vector<int>& A) {\n        int n = A.size();\n        vector<int> dp(n, MIN);\n\n        auto maxDiff = [&](this auto&& maxDiff, int i) -> int {\n            if (i == n) return 0;\n\n            int& res = dp[i];\n            if (res != MIN) return res;\n\n            int sum = 0;\n\n            for (int j = 1; j <= 3 && i + j <= n; j++) {\n                sum += A[i + j - 1];\n                res = max(res, sum - maxDiff(i + j));\n            }\n\n            return res;\n        };\n\n        int d = maxDiff(0);\n        return s[(d > 0) - (d < 0) + 1];\n    }\n};",
+  "difficulty": "Hard",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Stone Game III",
+  "problemNumber": "1406",
+  "submissionDate": "2026-08-03T13:59:47.599Z",
+  "submissionUrl": "https://leetcode.com/problems/stone-game-iii/submissions/2092697762/?envType=daily-question&envId=2026-08-03"
+}
