@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int hammingDistance(int x, int y) {\n        int xr = x ^ y;\n        int cnt = 0;\n\n        while (xr != 0) {\n            cnt += xr & 1;\n            xr = xr >> 1;\n        }\n\n        return cnt;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Hamming Distance",
+  "problemNumber": "461",
+  "submissionDate": "2026-10-25T09:16:05.995Z",
+  "submissionUrl": "https://leetcode.com/problems/hamming-distance/submissions/2181253423/"
+}
