@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    string mostCommonWord(string paragraph, vector<string>& banned) {\n        \n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Most Common Word",
+  "problemNumber": "819",
+  "submissionDate": "2026-10-26T05:53:14.442Z",
+  "submissionUrl": "https://leetcode.com/problems/most-common-word/description/"
+}
