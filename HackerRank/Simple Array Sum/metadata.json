@@ -1,0 +1,9 @@
+{
+  "code": "#include <bits/stdc++.h>\nusing namespace std;\nclass Node {\npublic:\n    int data;\n    Node* next;\n\n    Node(int x) {\n        data = x;\n        next = nullptr;\n    }\n};\nvoid reverseQueue(queue<int> &q) {\n    // code here\n    for (int i = q.size() - 1; i >= 0; i--) {\n        int temp = q.front();\n        q.pop();\n        q.push(temp);\n\n    }\n\n\n}\nint main() {\nint n;\n    cin >> n;\n    int a[n];\n    int sum = 0;\n    for (int i = 0; i < n; i++) {\n        cin >> a[i];\n        sum += a[i];\n    }\n    cout << sum << endl;\n\n    return 0;\n}\n\n",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Simple Array Sum",
+  "submissionDate": "2026-08-13T18:13:45.803Z",
+  "submissionUrl": "https://www.hackerrank.com/challenges/simple-array-sum/problem?isFullScreen=true"
+}
