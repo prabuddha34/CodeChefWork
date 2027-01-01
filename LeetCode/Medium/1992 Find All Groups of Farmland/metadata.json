@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    vector<vector<int>> findFarmland(vector<vector<int>>& land) {\n        vector<vector<bool>> visited(land.size(), vector<bool>(land[0].size(), false));\n        vector<vector<int>> ans;\n        for (int row1 = 0; row1 < land.size(); row1++) {\n            for (int col1 = 0; col1 < land[0].size(); col1++) {\n                if (land[row1][col1] && !visited[row1][col1]) {\n                    int row2 = 0, col2 = 0;\n                    DFS(land, visited, row1, col1, row2, col2);\n                    ans.push_back({row1, col1, row2, col2});\n                }\n            }\n        }\n        \n        return ans;\n    }\n\nprivate:\n    // The four directions in which traversal will be done.\n    int dirs[4][2] = {{-1, 0}, {0, -1}, {0, 1}, {1, 0}};\n    // Returns true if the coordinate is within the boundary of the matrix.\n    bool isWithinFarm(int x, int y, int N, int M) {\n        return x >= 0 && x < N && y >= 0 && y < M;\n    }\n    \n    void DFS(vector<vector<int>>& land, vector<vector<bool>>& visited, int x, int y, int& row2,\n        int& col2) {\n        visited[x][y] = true;\n        // Maximum x and y for the bottom right cell.\n        row2 = max(row2, x); col2 = max(col2, y);\n        \n        for (auto dir : dirs) {\n            // Neighbor cell coordinates.\n            int newX = x + dir[0], newY = y + dir[1];\n            // If the neighbor is within the matrix and is a farmland cell and is not visited yet.\n            if (isWithinFarm(newX, newY, land.size(), land[0].size()) && !visited[newX][newY]\n                    && land[newX][newY]) {\n                DFS(land, visited, newX, newY, row2, col2);\n            }\n        }\n    }    \n};",
+  "difficulty": "Medium",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Find All Groups of Farmland",
+  "problemNumber": "1992",
+  "submissionDate": "2026-12-15T11:42:44.913Z",
+  "submissionUrl": "https://leetcode.com/problems/find-all-groups-of-farmland/submissions/2217623553/?envType=daily-question&envId=2026-12-15"
+}
