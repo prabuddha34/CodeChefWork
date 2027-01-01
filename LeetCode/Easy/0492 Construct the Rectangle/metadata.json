@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    vector<int> constructRectangle(int area) {\n        int w = sqrt(area);\n\n        while (area % w != 0) {\n            w--;\n        }\n\n        int l = area / w;\n\n        return {l, w};\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Construct the Rectangle",
+  "problemNumber": "492",
+  "submissionDate": "2026-10-25T09:29:22.408Z",
+  "submissionUrl": "https://leetcode.com/problems/construct-the-rectangle/"
+}
