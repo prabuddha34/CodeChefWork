@@ -1,10 +1,10 @@
 {
-  "code": "class Solution {\npublic:\n    bool rotateString(string s, string goal) {\n        \n    }\n};",
+  "code": "class Solution {\npublic:\n    bool rotateString(string s, string goal) {\n        if\n    }\n};",
   "difficulty": "Easy",
   "language": "c++",
   "platform": "LeetCode",
   "problemName": "Rotate String",
   "problemNumber": "796",
-  "submissionDate": "2026-10-26T05:44:16.483Z",
-  "submissionUrl": "https://leetcode.com/problems/rotate-string/description/"
+  "submissionDate": "2026-10-26T05:45:18.652Z",
+  "submissionUrl": "https://leetcode.com/problems/rotate-string/"
 }
