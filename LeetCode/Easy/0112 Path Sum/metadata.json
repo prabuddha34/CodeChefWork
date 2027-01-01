@@ -1,0 +1,10 @@
+{
+  "code": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    bool hasPathSum(TreeNode* root, int targetSum) {\n        if(!root){\n            return false; //this is my edge case scenario\n        }\n             if (!root->left && !root->right) {\n            return targetSum == root->val;\n        }\n         bool left_sum = hasPathSum(root->left, targetSum - root->val);\n        bool right_sum = hasPathSum(root->right, targetSum - root->val);\n        \n        return left_sum || right_sum;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Path Sum",
+  "problemNumber": "112",
+  "submissionDate": "2026-08-02T07:00:12.108Z",
+  "submissionUrl": "https://leetcode.com/problems/path-sum/"
+}
