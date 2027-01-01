@@ -1,10 +1,10 @@
 {
-  "code": "class Solution {\npublic:\n    double largestTriangleArea(vector<vector<int>>& points) {\n        \n    }\n};",
+  "code": "class Solution {\npublic:\n    double largestTriangleArea(vector<vector<int>>& points) {\n        double \n    }\n};",
   "difficulty": "Easy",
   "language": "c++",
   "platform": "LeetCode",
   "problemName": "Largest Triangle Area",
   "problemNumber": "812",
-  "submissionDate": "2026-10-26T05:48:36.016Z",
+  "submissionDate": "2026-10-26T05:49:34.412Z",
   "submissionUrl": "https://leetcode.com/problems/largest-triangle-area/"
 }
