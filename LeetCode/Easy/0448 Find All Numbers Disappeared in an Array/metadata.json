@@ -1,0 +1,10 @@
+{
+  "code": "\nclass Solution {\npublic:\n    vector<int> findDisappearedNumbers(vector<int>& nums) {\n        sort(nums.begin(), nums.end());\n\n        int n = nums.size();\n        vector<int> ans;\n        int j = 0;\n\n        for (int i = 1; i <= n; i++) {\n            while (j < n && nums[j] < i) {\n                j++;\n            }\n\n            if (j == n || nums[j] != i) {\n                ans.push_back(i);\n            }\n        }\n\n        return ans;\n    }\n};\n",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Find All Numbers Disappeared in an Array",
+  "problemNumber": "448",
+  "submissionDate": "2026-10-20T06:11:28.109Z",
+  "submissionUrl": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/?envType=problem-list-v2&envId=array"
+}
