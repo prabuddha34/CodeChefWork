@@ -1,7 +1,7 @@
 class Solution {
 public:
     double largestTriangleArea(vector<vector<int>>& points) {
-        double area=0.0;
+        double areaL=0.0;
         int n=points.size();
         //o(n3) god help me lol 
         for(int i=0;i<n;i++){
@@ -12,7 +12,7 @@ public:
                     int x3 = points[k][0], y3 = points[k][1];
                     //gets those vals and cal the area 
                     double area = 0.5 * abs(x1*(y2 - y3) + x2*(y3 - y1) + x3*(y1 - y2)); 
-                    
+
                 }
             }
         }
