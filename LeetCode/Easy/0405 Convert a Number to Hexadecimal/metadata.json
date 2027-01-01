@@ -1,0 +1,10 @@
+{
+  "code": "\nclass Solution {\npublic:\n    string toHex(int num) {\n        string hex;\n\n        if (num == 0) {\n            return \"0\";\n        }\n\n        unsigned int n = num;\n\n        while (n != 0 && hex.length() < 8) {\n            int digit = n & 15;\n            n = n >> 4;\n\n            switch (digit) {\n                case 0: hex = \"0\" + hex; break;\n                case 1: hex = \"1\" + hex; break;\n                case 2: hex = \"2\" + hex; break;\n                case 3: hex = \"3\" + hex; break;\n                case 4: hex = \"4\" + hex; break;\n                case 5: hex = \"5\" + hex; break;\n                case 6: hex = \"6\" + hex; break;\n                case 7: hex = \"7\" + hex; break;\n                case 8: hex = \"8\" + hex; break;\n                case 9: hex = \"9\" + hex; break;\n                case 10: hex = \"a\" + hex; break;\n                case 11: hex = \"b\" + hex; break;\n                case 12: hex = \"c\" + hex; break;\n                case 13: hex = \"d\" + hex; break;\n                case 14: hex = \"e\" + hex; break;\n                case 15: hex = \"f\" + hex; break;\n            }\n        }\n\n        return hex;\n    }\n};\n",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Convert a Number to Hexadecimal",
+  "problemNumber": "405",
+  "submissionDate": "2026-10-25T09:06:46.696Z",
+  "submissionUrl": "https://leetcode.com/problems/convert-a-number-to-hexadecimal/submissions/2181247992/"
+}
