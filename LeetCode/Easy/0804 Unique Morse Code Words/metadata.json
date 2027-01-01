@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int uniqueMorseRepresentations(vector<string>& words) {\n         vector<string> d = {\".-\", \"-...\", \"-.-.\", \"-..\", \".\", \"..-.\", \"--.\", \"....\", \"..\", \".---\", \"-.-\", \".-..\", \"--\", \"-.\", \"---\", \".--.\", \"--.-\", \".-.\", \"...\", \"-\", \"..-\", \"...-\", \".--\", \"-..-\", \"-.--\", \"--..\"};\n           unordered_set<string> s;\n           for(auto w:words){\n            string code;\n                for (auto c : w) code += d[c - 'a'];\n            s.insert(code);\n           }\n           return s.size();\n         \n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Unique Morse Code Words",
+  "problemNumber": "804",
+  "submissionDate": "2026-10-26T05:48:01.337Z",
+  "submissionUrl": "https://leetcode.com/problems/unique-morse-code-words/"
+}
