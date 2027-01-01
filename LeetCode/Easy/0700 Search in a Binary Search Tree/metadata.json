@@ -1,10 +1,10 @@
 {
   "code": "/**\n * Definition for a binary tree node.\n * struct TreeNode {\n *     int val;\n *     TreeNode *left;\n *     TreeNode *right;\n *     TreeNode() : val(0), left(nullptr), right(nullptr) {}\n *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}\n *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}\n * };\n */\nclass Solution {\npublic:\n    TreeNode* searchBST(TreeNode* root, int val) {\n        if(root == NULL) //so here we aint getting anything god damn it ! so \n        return nullptr; //null bro \n\n        if(root->val ==val){\n            return root; //search the left portion !\n        }\n        else if(root->val >val){\n           return  searchBST(root->left,val); //call theem  in the part \n        }\n        else{\n            return searchBST(root->right,val); //search them\n        }\n        \n    }\n};",
   "difficulty": "Easy",
-  "language": "c++",
+  "language": "unknown",
   "platform": "LeetCode",
   "problemName": "Search in a Binary Search Tree",
   "problemNumber": "700",
-  "submissionDate": "2026-10-26T05:24:11.272Z",
-  "submissionUrl": "https://leetcode.com/problems/search-in-a-binary-search-tree/submissions/2181928414/"
+  "submissionDate": "2026-10-26T05:24:18.450Z",
+  "submissionUrl": "https://leetcode.com/problems/design-hashmap/description/"
 }
