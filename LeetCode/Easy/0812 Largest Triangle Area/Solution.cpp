@@ -2,6 +2,6 @@ class Solution {
 public:
     double largestTriangleArea(vector<vector<int>>& points) {
         double area=0.0;
-        int n=po
+        int n=points.size)_
     }
 };
