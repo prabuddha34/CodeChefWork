@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n       int findShortestSubArray(vector<int>& A) {\n        unordered_map<int, int> count, first;\n        int res = 0, degree = 0;\n        for (int i = 0; i < A.size(); ++i) {\n            if (first.count(A[i]) == 0) first[A[i]] = i;\n            if (++count[A[i]] > degree) {\n                degree = count[A[i]];\n                res = i - first[A[i]] + 1;\n            } else if (count[A[i]] == degree)\n                res = min(res, i - first[A[i]] + 1);\n        }\n        return res;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Degree of an Array",
+  "problemNumber": "697",
+  "submissionDate": "2026-10-26T05:18:33.556Z",
+  "submissionUrl": "https://leetcode.com/problems/degree-of-an-array/submissions/2181924573/"
+}
