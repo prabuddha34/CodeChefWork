@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int findMaxConsecutiveOnes(vector<int>& nums) {\n        int res=0;\n        int cunt=0;\n        for(int n:nums){\n            if(n==0){\n                cunt=0;\n            }\n            else{\n                cunt++;\n            }\n            if(res<cunt){\n                res=cunt;\n            }\n        }\n        return res;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Max Consecutive Ones",
+  "problemNumber": "485",
+  "submissionDate": "2026-10-25T09:25:17.402Z",
+  "submissionUrl": "https://leetcode.com/problems/max-consecutive-ones/submissions/2181258810/"
+}
