@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\n    static constexpr int dx[4] = {0, 1, 0, -1};\n    static constexpr int dy[4] = {1, 0, -1, 0};\n\npublic:\n    int minMoves(vector<string>& classroom, int energy) {\n        int m = classroom.size();\n        int n = classroom[0].size();\n        vector id(m, vector<int>(n));\n        int sx, sy, cnt = 0;\n        for (int i = 0; i < m; i++) {\n            for (int j = 0; j < n; j++) {\n                if (classroom[i][j] == 'S') {\n                    sx = i;\n                    sy = j;\n                } else if (classroom[i][j] == 'L') {\n                    id[i][j] = 1 << cnt++;\n                }\n            }\n        }\n\n        vector bestEnergy(m, vector(n, vector<int>(1 << cnt, -1)));\n        bestEnergy[sx][sy][0] = energy;\n        struct Info {\n            int x, y, mask, e, steps;\n        };\n        queue<Info> q;\n        q.push({sx, sy, 0, energy, 0});\n        while (!q.empty()) {\n            Info t = q.front();\n            q.pop();\n            if (t.mask == (1 << cnt) - 1) {\n                return t.steps;\n            }\n            if (t.e == 0) {\n                continue;\n            }\n            for (int i = 0; i < 4; i++) {\n                int nx = t.x + dx[i];\n                int ny = t.y + dy[i];\n\n                if (nx < 0 || nx >= m || ny < 0 || ny >= n ||\n                    classroom[nx][ny] == 'X') {\n                    continue;\n                }\n\n                int ne = classroom[nx][ny] == 'R' ? energy : t.e - 1;\n                int nmask = t.mask | id[nx][ny];\n\n                if (ne > bestEnergy[nx][ny][nmask]) {\n                    bestEnergy[nx][ny][nmask] = ne;\n                    q.push({nx, ny, nmask, ne, t.steps + 1});\n                }\n            }\n        }\n        return -1;\n    }\n};",
+  "difficulty": "Medium",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Minimum Moves to Clean the Classroom",
+  "problemNumber": "3568",
+  "submissionDate": "2026-09-01T04:28:47.912Z",
+  "submissionUrl": "https://leetcode.com/problems/minimum-moves-to-clean-the-classroom/?envType=daily-question&envId=2026-09-01"
+}
